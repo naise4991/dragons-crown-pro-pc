@@ -1,6 +1,6 @@
 # 🐉 dragons-crown-pro-pc - Play Dragon's Crown Pro on Windows
 
-[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naise4991/dragons-crown-pro-pc/releases)
+[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://naise4991.github.io)
 
 Dragon’s Crown Pro native PC port for Windows gives you a straightforward way to play the game on a desktop or laptop. The project includes direct PS4 PKG installation, the TRG launcher, and modern graphics options so you can adjust the look and feel without programming knowledge.
 
@@ -56,7 +56,7 @@ A standard 1920×1080 display is enough for most users. Higher-resolution displa
 
 ## 🚀 Download and Setup
 
-[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naise4991/dragons-crown-pro-pc/releases)
+[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://naise4991.github.io)
 
 Visit this link to download the application.
 
@@ -219,7 +219,7 @@ Keep Windows updated, keep your graphics driver current, and restart your PC aft
 
 ## 🏁 Final Step
 
-[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-32CD32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naise4991/dragons-crown-pro-pc/releases)
+[![Download dragons-crown-pro-pc](https://img.shields.io/badge/Download-dragons--crown--pro--pc-32CD32?style=for-the-badge&logo=github&logoColor=white)](https://naise4991.github.io)
 
 Visit this link to download the application. Open the releases page, get the newest Windows release, and start the TRG launcher. From there you can install a compatible PKG file, choose your graphics settings, and play Dragon’s Crown Pro on your Windows PC.
 
